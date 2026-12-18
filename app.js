@@ -2,7 +2,8 @@
 
 class NewsHub {
     constructor() {
-        this.API_KEY = 'b122e701f4824ca8ac6fa8959d2fbd7c';
+        // API Key should be set via config.js (gitignored) or environment variable
+        this.API_KEY = window.NEWSAPI_KEY || '';
         this.API_URL = 'https://newsapi.org/v2/top-headlines';
         this.currentUser = null;
         this.speechSynthesis = window.speechSynthesis;

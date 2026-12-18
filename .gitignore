@@ -18,5 +18,8 @@ Thumbs.db
 # Logs
 *.log
 
+# Config files with secrets
+config.js
+
 # Node modules (if any)
 node_modules/
