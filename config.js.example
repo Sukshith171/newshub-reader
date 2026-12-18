@@ -1,4 +1,0 @@
-// Rename this file to config.js and add your API key
-// config.js is gitignored - never commit your real API key!
-
-window.NEWSAPI_KEY = 'your_newsapi_key_here';
